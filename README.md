@@ -32,8 +32,6 @@ The dataset is structured as follows. Each directory contains multiple jsonl.gz 
 
 Each jsonl file consists of the following fields:
 - `ID`: data ID
-- `data_name`: dataset name 
-- `category`: category
 - `text`: text content
 
 ## License
